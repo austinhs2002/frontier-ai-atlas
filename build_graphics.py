@@ -24,7 +24,7 @@ def figure(filename, title, intro, columns, rows, foot):
              f'<title>{escape(title)}</title>',
              f'<rect width="1600" height="900" fill="{PAPER}"/>',
              text(76, 70, "Frontier AI Atlas", 33, serif=True, bold=True),
-             text(1278, 65, "FIELD EDITION  /  NOV 2026", 16, SOFT), line(76, 95, 1524),
+             text(1278, 65, "FIELD EDITION  /  DEC 2026", 16, SOFT), line(76, 95, 1524),
              text(76, 198, title, 76, serif=True), text(80, 253, intro, 25, SOFT)]
     for x, label in columns:
         parts.append(text(x, 335, label.upper(), 17, SOFT, bold=True))
@@ -45,25 +45,25 @@ if __name__ == "__main__":
            "Seven assignments from a builder’s November project notes and benchmark comparisons.",
            [(76, "Assignment"), (630, "First pick"), (1080, "Effort")],
            [((job, model, effort), color) for job, model, effort, color in [
-               ("Lead the project", "Opus 5.5", "High", CLAY),
+               ("Lead the project", "Opus 5.5", "Medium / high", CLAY),
                ("Own the code", "Opus 5.5", "High / max", CLAY),
                ("Review security", "Neon", "High", FERN),
                ("Build the hero mesh", "Astra 6.2", "Medium", IRIS),
                ("Repair an existing asset", "Astra 6.2", "High", IRIS),
-               ("Design worlds and systems", "Fable 5.2", "Medium / high", CLAY),
+               ("Design worlds and systems", "Fable 5.2", "Medium", CLAY),
                ("Stretch an API budget", "Sol 6.2", "High / xhigh", IRIS)]],
            "Project picks depend on the brief. The interactive edition gives the rationale and switch condition for each role.")
     figure("02-pareto-and-3d-leap.svg", "Same index. Eighteen times the price.",
            "At index 55, the atlas records a $9.46 difference in benchmark cost per task.",
            [(76, "Configuration"), (670, "API cost / task"), (1090, "AA index v5")],
            [(("Sol high", "$0.56", "55"), IRIS), (("Sonnet max", "$10.02", "55"), CLAY)],
-           "Source: Artificial Analysis values recorded in the November atlas. $10.02 divided by $0.56 is approximately 17.9.")
+           "Source: Artificial Analysis values recorded in the atlas, checked December 7. $10.02 divided by $0.56 is approximately 17.9.")
     figure("03-effort-and-drama.svg", "The Gemini gap closes with effort.",
            "At high, both reach index 60. Neon costs $3.74 per AA task and Carbon costs $7.76.",
            [(76, "Effort"), (670, "Carbon / index"), (1090, "Neon / index")],
            [(("Low", "54", "44"), FERN), (("Medium", "58", "55"), FERN),
             (("High", "60", "60"), FERN), (("Peak: high / xhigh", "60", "62"), FERN)],
-           "Source: AA Intelligence Index v5 values recorded in the November atlas. Peak compares different effort settings.")
+           "Source: AA Intelligence Index v5 values recorded in the atlas, checked December 7. Peak compares different effort settings.")
     figure("04-tri-lab-routing-cards.svg", "A tie on the terminal.",
            "For a long-horizon assignment, the additional 20-step observation changes the routing decision.",
            [(76, "Model"), (650, "Native Terminal-Bench 4.1"), (1180, "BOBA 20-step")],

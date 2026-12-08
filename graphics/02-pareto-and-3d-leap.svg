@@ -2,7 +2,7 @@
 <title>Same index. Eighteen times the price.</title>
 <rect width="1600" height="900" fill="#F6F3EC"/>
 <text x="76" y="70" font-family="Georgia,serif" font-size="33" font-weight="650" fill="#222623">Frontier AI Atlas</text>
-<text x="1278" y="65" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#555D58">FIELD EDITION  /  NOV 2026</text>
+<text x="1278" y="65" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" fill="#555D58">FIELD EDITION  /  DEC 2026</text>
 <path d="M76 95 H1524" stroke="#C7CABF"/>
 <text x="76" y="198" font-family="Georgia,serif" font-size="76" font-weight="400" fill="#222623">Same index. Eighteen times the price.</text>
 <text x="80" y="253" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#555D58">At index 55, the atlas records a $9.46 difference in benchmark cost per task.</text>
@@ -18,5 +18,5 @@
 <text x="670" y="511.8" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="650" fill="#93432D">$10.02</text>
 <text x="1090" y="511.8" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#222623">55</text>
 <path d="M76 800 H1524" stroke="#C7CABF"/>
-<text x="76" y="848" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#555D58">Source: Artificial Analysis values recorded in the November atlas. $10.02 divided by $0.56 is approximately 17.9.</text>
+<text x="76" y="848" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#555D58">Source: Artificial Analysis values recorded in the atlas, checked December 7. $10.02 divided by $0.56 is approximately 17.9.</text>
 </svg>
