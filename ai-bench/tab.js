@@ -25,10 +25,11 @@
     var s = '<div class="box">' +
       '<p class="meta">Where it stands</p>' +
       '<p><b>' + esc(D.status.phase) + '</b></p>' +
-      table(['Benchmark', 'Tools', 'Questions answered', 'What it is'], D.benchmarks.map(function (b) {
+      '</div>' +
+      '<h3 class="stagehead">Planned formats</h3>' +
+      table(['Benchmark', 'Tools', 'Questions', 'What it is'], D.benchmarks.map(function (b) {
         return ['<b>' + esc(b.id) + '</b>', b.tools ? 'Yes' : 'No', b.set === 'full' ? 'All' : 'Other labs only', esc(b.text)];
-      })) +
-      '</div>';
+      }));
 
     s += '<h3 class="stagehead">Scores</h3>';
     if (!D.runs.length) {
@@ -128,7 +129,7 @@
       '<div>' +
         '<h3>Milestones</h3>' +
         table(['Date', 'Milestone', 'Status'], D.milestones.map(function (m) {
-          return [esc(m.date || '—'), esc(m.text), m.done ? 'Done' : 'Pending'];
+          return ['<span class="nowrap">' + esc(m.date || '—') + '</span>', esc(m.text), m.done ? 'Done' : 'Pending'];
         })) +
       '</div>' +
       '<div>' +

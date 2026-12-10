@@ -2,11 +2,11 @@
 // Raw numbers live in structured fields; prose lives in `text`/`notes`. Never publish benchmark
 // questions, answer keys or pilot item text here: aggregates and methodology only.
 window.AI_BENCH_DATA = {
-  updated: "2026-11-27",
-  version: "0.1.0",
+  updated: "2026-12-09",
+  version: "0.1.1",
   status: {
-    phase: "Allocation designed; contributor requests drafted, not yet sent",
-    summary: "An HLE-style hard exam written by a composite of frontier AI models, checked by a keeper model, reworded into one neutral voice, and scored by code. Two pilots have run; no exam runs yet."
+    phase: "Paused — halted while benchmark direction is reconsidered",
+    summary: "An HLE-style hard exam written by a composite of frontier AI models, checked by a keeper model, reworded into one neutral voice, and scored by code. Two pilots have run; exam runs are on hold while the benchmark direction is being reworked."
   },
 
   // How the exam is scored. There are no AI judges: answers are exact and checked by code.
